@@ -1,0 +1,11 @@
+Risk_ID,Asset_Process,Threat,Vulnerability,Likelihood,Impact,Inherent_Score,Risk_Rating,Treatment_Option,Annex_A_Controls,Risk_Owner,Target_Residual_Score,Status
+R-001,Microsoft 365 & Email,Phishing / Credential Theft,Lack of enforced phishing-resistant MFA across all staff,4,5,20,Critical,Mitigate,"A.5.17; A.6.3; A.8.5",IT Manager,5,Open - In Progress
+R-002,Customer PII Database (CRM/ERP),Ransomware Attack,Unpatched endpoints or unverified backups,3,5,15,High,Mitigate,"A.8.7; A.8.8; A.8.13",Head of InfoSec,5,Open - In Progress
+R-003,65 Corporate Laptops (Remote),Loss or Theft of Endpoint,Unencrypted drive or lack of remote wipe capability,3,4,12,High,Mitigate,"A.6.7; A.7.9; A.8.24",IT Manager,4,Open - Planned
+R-004,Sheffield Office Network,Power / Connectivity Outage (Climate/Weather),Single ISP link & no UPS backup in comms cabinet,3,3,9,Medium,Mitigate,"A.7.11; A.8.14",Operations Lead,3,Open - Planned
+R-005,Third-Party SaaS Vendors,Supply Chain Data Breach,Missing Data Processing Agreements or annual security reviews,3,4,12,High,Mitigate,"A.5.19; A.5.20; A.5.22",Procurement / Legal,4,Open - In Progress
+R-006,Fleet Dispatch Operations,Unauthorised Internal Access,Excessive user privileges & delayed leaver offboarding,3,4,12,High,Mitigate,"A.5.15; A.5.18; A.8.2",HR & IT Manager,4,Open - Planned
+R-007,Corporate Endpoints,Malware via Shadow IT / USB,Unrestricted local admin rights & USB storage access,3,3,9,Medium,Mitigate,"A.8.1; A.8.9; A.8.19",IT Manager,3,Open - Planned
+R-008,Public Web / External Driver Portal,DDoS or Injection Attack,Insufficient web application filtering & logging,2,4,8,Medium,Mitigate,"A.8.15; A.8.20; A.8.22",IT Manager,4,Open - Planned
+R-009,Paper Shipment Manifests,Physical Theft or Loss,Unlocked filing cabinets in Sheffield office,2,3,6,Medium,Mitigate,"A.7.2; A.7.7",Operations Lead,2,Accepted - Monitoring
+R-010,Security Incident Response,Delayed Breach Notification (>72h UK GDPR),Undefined incident escalation & ICO reporting playbook,3,4,12,High,Mitigate,"A.5.24; A.5.25; A.5.26",Head of InfoSec,4,Open - In Progress
