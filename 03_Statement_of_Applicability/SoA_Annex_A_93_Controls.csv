@@ -1,1 +1,94 @@
-
+Control_ID,Domain,Control_Title,Applicable,Justification,Implementation_Status,Control_Owner,Risk_Ref
+A.5.1,Organizational,Policies for information security,Yes,Required for Northgate Logistics Ltd ISMS governance,Implemented,Head of InfoSec,R-001
+A.5.2,Organizational,Information security roles and responsibilities,Yes,Clarifies ownership across 65 staff and lean IT team,Implemented,Head of InfoSec,R-006
+A.5.3,Organizational,Segregation of duties,Yes,Prevents conflicting privileges in ERP and finance workflows,In Progress,IT Manager,R-006
+A.5.4,Organizational,Management responsibilities,Yes,Leadership accountability under Clause 5.1,Implemented,Managing Director,R-001
+A.5.5,Organizational,Contact with authorities,Yes,ICO and law enforcement escalation channels for UK breaches,In Progress,Head of InfoSec,R-010
+A.5.6,Organizational,Contact with special interest groups,Yes,Threat intelligence and UK logistics advisories,Planned,Head of InfoSec,R-002
+A.5.7,Organizational,Threat intelligence,Yes,Supports proactive phishing and ransomware defence,In Progress,Head of InfoSec,R-002
+A.5.8,Organizational,Information security in project management,Yes,Embeds security gates into portal and ERP changes,Planned,IT Manager,R-008
+A.5.9,Organizational,Inventory of information and other associated assets,Yes,Tracks laptops SaaS apps and shipment data stores,In Progress,IT Manager,R-003
+A.5.10,Organizational,Acceptable use of information and other associated assets,Yes,Governed by Acceptable Use Policy across hybrid staff,Implemented,IT Manager,R-007
+A.5.11,Organizational,Return of assets,Yes,Mandatory laptop and badge return during offboarding,In Progress,HR & IT Manager,R-006
+A.5.12,Organizational,Classification of information,Yes,Separates public dispatch info from PII and financials,Planned,Head of InfoSec,R-002
+A.5.13,Organizational,Labelling of information,Yes,Supports handling rules for exports and manifests,Planned,Operations Lead,R-009
+A.5.14,Organizational,Information transfer,Yes,Protects carrier APIs and customer data exchanges,In Progress,IT Manager,R-005
+A.5.15,Organizational,Access control,Yes,Enforces RBAC across M365 and operational systems,In Progress,HR & IT Manager,R-006
+A.5.16,Organizational,Identity management,Yes,Centralised identity lifecycle for 65 staff,In Progress,IT Manager,R-006
+A.5.17,Organizational,Authentication information,Yes,Supports MFA and credential hygiene policies,In Progress,IT Manager,R-001
+A.5.18,Organizational,Access rights,Yes,Quarterly access reviews and timely revocation,Planned,HR & IT Manager,R-006
+A.5.19,Organizational,Information security in supplier relationships,Yes,Covers SaaS and haulage subcontractor risks,In Progress,Procurement / Legal,R-005
+A.5.20,Organizational,Addressing information security within supplier agreements,Yes,Requires DPAs and security schedules in contracts,In Progress,Procurement / Legal,R-005
+A.5.21,Organizational,Managing information security in the ICT supply chain,Yes,Addresses multi-tier software and cloud dependencies,Planned,Procurement / Legal,R-005
+A.5.22,Organizational,Monitoring review and change management of supplier services,Yes,Annual vendor assurance and SOC 2 / ISO checks,In Progress,Procurement / Legal,R-005
+A.5.23,Organizational,Information security for use of cloud services,Yes,Cloud-first M365 and ERP configuration baseline,Implemented,IT Manager,R-002
+A.5.24,Organizational,Information security incident management planning and preparation,Yes,Defines playbooks and escalation paths,In Progress,Head of InfoSec,R-010
+A.5.25,Organizational,Assessment and decision on information security events,Yes,Triage criteria for alerts and potential breaches,In Progress,Head of InfoSec,R-010
+A.5.26,Organizational,Response to information security incidents,Yes,Containment and recovery runbooks for ransomware,In Progress,Head of InfoSec,R-010
+A.5.27,Organizational,Learning from information security incidents,Yes,Post-incident reviews feed risk register updates,Planned,Head of InfoSec,R-010
+A.5.28,Organizational,Collection of evidence,Yes,Preserves forensic logs for disputes and ICO queries,Planned,Head of InfoSec,R-010
+A.5.29,Organizational,Information security during disruption,Yes,Maintains controls during Sheffield outages or failover,Planned,Operations Lead,R-004
+A.5.30,Organizational,ICT readiness for business continuity,Yes,Aligns backups and remote dispatch with RTO/RPO targets,In Progress,Operations Lead,R-002
+A.5.31,Organizational,Identification of legal statutory regulatory and contractual requirements,Yes,Tracks UK GDPR DPA 2018 and client mandates,Implemented,Head of InfoSec,R-010
+A.5.32,Organizational,Intellectual property rights,Yes,Protects licensed software and bespoke dispatch scripts,Implemented,Procurement / Legal,R-005
+A.5.33,Organizational,Protection of records,Yes,Retains audit logs tax records and manifests securely,In Progress,Operations Lead,R-009
+A.5.34,Organizational,Privacy and protection of PII,Yes,Core requirement for customer and driver records,In Progress,Head of InfoSec,R-010
+A.5.35,Organizational,Independent review of information security,Yes,Internal and external audit assurance under Clause 9.2,Planned,Head of InfoSec,R-001
+A.5.36,Organizational,Compliance with policies rules and standards for information security,Yes,Periodic policy adherence checks across teams,Planned,Head of InfoSec,R-001
+A.5.37,Organizational,Documented operating procedures,Yes,Standardises admin and backup tasks for lean IT,In Progress,IT Manager,R-002
+A.6.1,People,Screening,Yes,Pre-employment DBS and reference checks where permitted,Implemented,HR & IT Manager,R-006
+A.6.2,People,Terms and conditions of employment,Yes,Confidentiality and security clauses in contracts,Implemented,HR & IT Manager,R-006
+A.6.3,People,Information security awareness education and training,Yes,Phishing simulations and onboarding training for 65 staff,In Progress,Head of InfoSec,R-001
+A.6.4,People,Disciplinary process,Yes,Sanctions for policy breaches and misuse,Implemented,HR & IT Manager,R-006
+A.6.5,People,Responsibilities after termination or change of employment,Yes,Ongoing NDA obligations after exit or role change,Implemented,HR & IT Manager,R-006
+A.6.6,People,Confidentiality or non-disclosure agreements,Yes,Protects pricing routes and client data with partners,In Progress,Procurement / Legal,R-005
+A.6.7,People,Remote working,Yes,VPN MDM and home-network rules for hybrid staff,In Progress,IT Manager,R-003
+A.6.8,People,Information security event reporting,Yes,Clear reporting path for suspected phishing or leaks,Implemented,Head of InfoSec,R-010
+A.7.1,Physical,Physical security perimeters,Yes,Controlled entry to Sheffield office and depot zones,Implemented,Operations Lead,R-004
+A.7.2,Physical,Physical entry,Yes,Badge and visitor sign-in controls for offices,Implemented,Operations Lead,R-009
+A.7.3,Physical,Securing offices rooms and facilities,Yes,Locked comms and filing areas in Sheffield,In Progress,Operations Lead,R-009
+A.7.4,Physical,Physical security monitoring,Yes,CCTV and alarm coverage at key access points,Implemented,Operations Lead,R-004
+A.7.5,Physical,Protecting against physical and environmental threats,Yes,Flood and storm resilience aligned with Amd 1:2024,Planned,Operations Lead,R-004
+A.7.6,Physical,Working in secure areas,Yes,Supervised maintenance in server and dispatch rooms,Planned,Operations Lead,R-004
+A.7.7,Physical,Clear desk and clear screen,Yes,Locks manifests and auto-locks unattended screens,In Progress,Operations Lead,R-009
+A.7.8,Physical,Equipment siting and protection,Yes,Rack placement away from vents and leaks,Planned,Operations Lead,R-004
+A.7.9,Physical,Security of assets off-premises,Yes,Protects laptops and handhelds in transit,In Progress,IT Manager,R-003
+A.7.10,Physical,Storage media,Yes,Secure handling of removable and backup media,Planned,IT Manager,R-003
+A.7.11,Physical,Supporting utilities,Yes,UPS and power failover for Sheffield comms cabinet,Planned,Operations Lead,R-004
+A.7.12,Physical,Cabling security,Yes,Conduit and patch-panel protection in office,Planned,Operations Lead,R-004
+A.7.13,Physical,Equipment maintenance,Yes,Scheduled servicing for network and depot hardware,Planned,Operations Lead,R-004
+A.7.14,Physical,Secure disposal or re-use of equipment,Yes,Certified erasure or destruction before retirement,In Progress,IT Manager,R-003
+A.8.1,Technological,User endpoint devices,Yes,Hardened baseline for corporate laptops and mobiles,In Progress,IT Manager,R-007
+A.8.2,Technological,Privileged access rights,Yes,PAM and removal of standing local admin rights,In Progress,IT Manager,R-006
+A.8.3,Technological,Information access restriction,Yes,Scoped access to CRM ERP and financial shares,In Progress,IT Manager,R-006
+A.8.4,Technological,Access to source code,No,No proprietary source code developed in-house,Not Applicable,IT Manager,N/A
+A.8.5,Technological,Secure authentication,Yes,Phishing-resistant MFA across M365 and portals,In Progress,IT Manager,R-001
+A.8.6,Technological,Capacity management,Yes,Monitors storage compute and bandwidth headroom,Planned,IT Manager,R-004
+A.8.7,Technological,Protection against malware,Yes,EDR deployment across endpoints and servers,In Progress,IT Manager,R-002
+A.8.8,Technological,Management of technical vulnerabilities,Yes,Patch SLAs and scanning for CVEs,In Progress,IT Manager,R-002
+A.8.9,Technological,Configuration management,Yes,Baseline drift checks for cloud and endpoints,In Progress,IT Manager,R-007
+A.8.10,Technological,Information deletion,Yes,Retention and purge rules for expired PII,Planned,Head of InfoSec,R-010
+A.8.11,Technological,Data masking,Yes,Masks sensitive fields in test and support views,Planned,IT Manager,R-002
+A.8.12,Technological,Data leakage prevention,Yes,DLP rules on email exports and uploads,Planned,Head of InfoSec,R-002
+A.8.13,Technological,Information backup,Yes,Immutable offline backups with restore tests,In Progress,IT Manager,R-002
+A.8.14,Technological,Redundancy of information processing facilities,Yes,Dual ISP / failover for critical workflows,Planned,Operations Lead,R-004
+A.8.15,Technological,Logging,Yes,Centralised auth admin and portal audit logs,In Progress,IT Manager,R-008
+A.8.16,Technological,Monitoring activities,Yes,Alerting and anomaly detection on key assets,In Progress,Head of InfoSec,R-002
+A.8.17,Technological,Clock synchronisation,Yes,NTP sync for accurate forensic timelines,Implemented,IT Manager,R-010
+A.8.18,Technological,Use of privileged utility programs,Yes,Restricts admin diagnostic and recovery tools,Planned,IT Manager,R-007
+A.8.19,Technological,Installation of software on operational systems,Yes,Blocks unauthorised installers on endpoints,In Progress,IT Manager,R-007
+A.8.20,Technological,Networks security,Yes,Segmentation firewalling and TLS enforcement,In Progress,IT Manager,R-008
+A.8.21,Technological,Security of network services,Yes,Hardened VPN DNS and carrier integrations,In Progress,IT Manager,R-008
+A.8.22,Technological,Segregation of networks,Yes,Separates guest IoT and corporate VLANs,Planned,IT Manager,R-008
+A.8.23,Technological,Web filtering,Yes,Blocks malicious domains and phishing URLs,In Progress,IT Manager,R-001
+A.8.24,Technological,Use of cryptography,Yes,Full-disk encryption and TLS in transit,In Progress,IT Manager,R-003
+A.8.25,Technological,Secure development life cycle,No,Portal and ERP are SaaS-hosted with minimal customisation,Not Applicable,IT Manager,N/A
+A.8.26,Technological,Application security requirements,Yes,Security criteria for driver portal updates,Planned,IT Manager,R-008
+A.8.27,Technological,Secure architecture and engineering principles,Yes,Zero-trust defaults for new integrations,Planned,IT Manager,R-008
+A.8.28,Technological,Secure coding,No,No internal application codebase maintained,Not Applicable,IT Manager,N/A
+A.8.29,Technological,Security testing in development and acceptance,Yes,Pre-release checks on portal changes,Planned,IT Manager,R-008
+A.8.30,Technological,Outsourced development,Yes,Contractual checks for third-party portal work,Planned,Procurement / Legal,R-005
+A.8.31,Technological,Separation of development test and production,Yes,Isolates staging from live dispatch data,Planned,IT Manager,R-008
+A.8.32,Technological,Change management,Yes,Approved change windows and rollback plans,In Progress,IT Manager,R-002
+A.8.33,Technological,Test information,Yes,Avoids unmasked live PII in test environments,Planned,IT Manager,R-002
+A.8.34,Technological,Protection of information systems during audit testing,Yes,Read-only scoped accounts during assessments,Planned,Head of InfoSec,R-001
